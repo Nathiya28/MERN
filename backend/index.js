@@ -6,12 +6,11 @@ const jwt = require("jsonwebtoken");
 const multer = require("multer");
 const path = require("path");
 const cors = require("cors");
-
 app.use(express.json());
 app.use(cors());
 
 // Database Connection with MongoDB
-mongoose.connect("mongodb+srv://nathiya28122005_db_user:killeveryone@cluster0.fvwg8jt.mongodb.net/MERN")
+mongoose.connect("mongodb+srv://nathiya28122005_db_user:killeveryone@cluster0.xbvppiz.mongodb.net/MERN")
 
 // API Creation
 app.get("/", (req, res) => {
